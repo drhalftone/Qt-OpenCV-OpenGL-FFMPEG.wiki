@@ -3,10 +3,10 @@ Welcome to the Qt-OpenCV-OpenGL wiki! This is a Qt application that displays liv
 Here is an example of display raw video:
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/ScreenShot01.jpg)
 Here is an example of Harris feature detection:
-![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/ScreenShot02.jpg)
-Here is an example of Sobel edge detection:
-![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/ScreenShot03.jpg)
-Here is an example of facial feature tracking:
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/ScreenShot04.jpg)
-Here is an example of randomly swapping pixels around (please note this takes a long time to launch):
+Here is an example of Sobel edge detection:
+![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/ScreenShot02.jpg)
+Here is an example of facial feature tracking:
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/ScreenShot05.jpg)
+Here is an example of randomly swapping pixels around (please note this takes a long time to launch):
+![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/ScreenShot03.jpg)
