@@ -2,7 +2,7 @@ Welcome to the Qt-OpenCV-OpenGL wiki! This is a Qt application that displays liv
 
 Here is an example of display raw video:
 
-Images/ScreenShot01.jpg
+![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/ScreenShot01.jpg)
 
 Here is an example of Harris feature detection:
 
