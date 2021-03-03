@@ -17,6 +17,7 @@ This part is easy.  Just connect the VividTrac and microphone to your PC or lapt
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4397.jpeg)
 
 ## Performing intubations
+For recording video and audio to disk on a Windows PC, you can use the Windows Camera App found in the start menu.  We have posted an instructional video on Youtube for this (https://youtu.be/GSYiiBjBOzU).
 
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4396.jpeg)
 
