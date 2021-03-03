@@ -2,5 +2,13 @@
 First, let me take the time to thank you for sacrificing your time to this project.  We are trying to develop an automated training tool for first responders to learn to perform proper intubations.  This is going to require a lot of videos of both good and bad behaviors.  The rest of this page is meant to provide instructions for setting up the intubation mannequin, properly connecting the microphone and camera to your computer, and then how to use the video recording app provided by your operating system.  Finally, we include instructions for sending your videos back to me using wetransfer.com.
 
 ## Unpacking the mannequin
+When you unpack the mannequin from the blue canvas bag, you will find the following items shown in the picture below:
+* intubation training mannequin
+* VividTrac video laryngoscope with USB-2.0 extension cable
+* microphone and speaker headset with USB audio adapter
+* intubation tube 
+Do not be scared of breaking any of these items.  They are inexpensive and easy to replace. 
+
+![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4391.jpeg)
 
 
