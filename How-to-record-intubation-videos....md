@@ -10,6 +10,10 @@ When you unpack the mannequin from the blue canvas bag, you will find the follow
 Do not be scared of breaking any of these items.  They are inexpensive and easy to replace. 
 
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4391.jpeg)
+
+## Setting up for recording
+This part is easy.  Just connect the VividTrac and microphone to your PC or laptop using your computer's available USB ports.  Both devices use older USB 2.0 ports.  Newer laptops having USB-C connectors will require a USB hub.  The photograph below shows the two devices connected to my 2015 Apple Mac Book Pro.
+
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4396.jpeg)
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4397.jpeg)
 
