@@ -10,5 +10,7 @@ When you unpack the mannequin from the blue canvas bag, you will find the follow
 Do not be scared of breaking any of these items.  They are inexpensive and easy to replace. 
 
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4391.jpeg)
+![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4396.jpeg)
+![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4397.jpeg)
 
 
