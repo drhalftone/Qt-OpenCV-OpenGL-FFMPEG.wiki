@@ -18,7 +18,7 @@ This part is easy.  Just connect the VividTrac and microphone to your PC or lapt
 
 ## Performing intubations
 
-
 ![](https://github.com/drhalftone/Qt-OpenCV-OpenGL/blob/master/Images/IMG_4396.jpeg)
+
 
 
